@@ -144,10 +144,11 @@ Thumbs.db
 *.pkl
 *.pickle
 *.h5
-*.hdf5
-models/
-checkpoints/
+*.hdf5checkpoints/
 *.ckpt
 *.pt
 *.pth
+
+# AI artifacts (generated documentation, etc.)
+ai_artifacts/
 
